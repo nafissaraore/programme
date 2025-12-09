@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soirée de Gala - Programme</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.8);
+            border: 2px solid #d4af37;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(212, 175, 55, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            color: #d4af37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(212, 175, 55, 0.5);
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            color: #ffffff;
+            font-style: italic;
+        }
+
+        .info-section {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 10px;
+        }
+
+        .info-section p {
+            font-size: 1.1em;
+            margin: 10px 0;
+            color: #d4af37;
+        }
+
+        .program {
+            margin-top: 30px;
+        }
+
+        .program-item {
+            display: flex;
+            align-items: center;
+            padding: 25px;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, rgba(212, 175, 55, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%);
+            border-left: 5px solid #d4af37;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .program-item:hover {
+            transform: translateX(10px);
+            background: linear-gradient(90deg, rgba(212, 175, 55, 0.25) 0%, rgba(0, 0, 0, 0.4) 100%);
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .time {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #d4af37;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .activity {
+            flex: 1;
+            font-size: 1.3em;
+            color: #ffffff;
+            padding-left: 30px;
+            border-left: 2px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .icon {
+            font-size: 2em;
+            margin-right: 20px;
+        }
+
+        .menu-section {
+            margin: 40px 0;
+            padding: 30px;
+            background: rgba(212, 175, 55, 0.05);
+            border-radius: 10px;
+            border: 2px solid #d4af37;
+        }
+
+        .menu-title {
+            text-align: center;
+            font-size: 2em;
+            color: #d4af37;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .menu-category {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            border-left: 4px solid #d4af37;
+        }
+
+        .menu-category h3 {
+            color: #d4af37;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .menu-item {
+            font-size: 1.2em;
+            color: #ffffff;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        .menu-description {
+            font-size: 1em;
+            color: #cccccc;
+            font-style: italic;
+            margin: 5px 0 10px 20px;
+        }
+
+        .menu-alternative {
+            text-align: center;
+            color: #d4af37;
+            font-style: italic;
+            margin: 15px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #d4af37;
+            color: #d4af37;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .program-item {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .time {
+                margin-bottom: 10px;
+                min-width: auto;
+            }
+
+            .activity {
+                padding-left: 0;
+                border-left: none;
+                border-top: 2px solid rgba(212, 175, 55, 0.3);
+                padding-top: 15px;
+            }
+        }
+
+        .decoration {
+            text-align: center;
+            font-size: 2em;
+            color: #d4af37;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✨ Soirée de Gala ✨</h1>
+            <p class="subtitle">Programme de la soirée</p>
+        </div>
+
+        <div class="info-section">
+            <p>📅 <strong>Date:</strong> À venir</p>
+            <p>📍 <strong>Lieu:</strong> À venir</p>
+            <p>🕐 <strong>Début:</strong> 19h00</p>
+        </div>
+
+        <div class="decoration">◆◆◆</div>
+
+        <div class="program">
+            <div class="program-item">
+                <span class="icon">🎭</span>
+                <div class="time">19h00</div>
+                <div class="activity">Accueil des invités</div>
+            </div>
+
+            <div class="program-item">
+                <span class="icon">🎤</span>
+                <div class="time">19h30</div>
+                <div class="activity">Allocution d'ouverture</div>
+            </div>
+
+            <div class="program-item">
+                <span class="icon">🎵</span>
+                <div class="time">20h00</div>
+                <div class="activity">Prestation artistique</div>
+            </div>
+
+            <div class="program-item">
+                <span class="icon">🏆</span>
+                <div class="time">20h30</div>
+                <div class="activity">Remise de prix</div>
+            </div>
+
+            <div class="program-item">
+                <span class="icon">🍽️</span>
+                <div class="time">21h00</div>
+                <div class="activity">Dîner gastronomique</div>
+            </div>
+
+            <div class="program-item">
+                <span class="icon">💬</span>
+                <div class="time">21h30</div>
+                <div class="activity">Mot de fin</div>
+            </div>
+        </div>
+
+        <div class="decoration">◆◆◆</div>
+
+        <div class="menu-section">
+            <h2 class="menu-title">🍽️ Menu Gastronomique 🍽️</h2>
+            
+            <div class="menu-category">
+                <h3>Mise en Bouche</h3>
+                <p class="menu-item">Velouté de champignons aux truffes</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Entrée</h3>
+                <p class="menu-item">Salade de crevettes marinées</p>
+                <p class="menu-description">Accompagnée de sa vinaigrette à l'avocat</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Plat Principal</h3>
+                <p class="menu-item">Filet de bœuf rossini</p>
+                <p class="menu-description">Sauce au foie gras et légumes de saison</p>
+                <p class="menu-alternative">ou</p>
+                <p class="menu-item">Suprême de poulet farci</p>
+                <p class="menu-description">Accompagné de riz parfumé et légumes grillés</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Dessert</h3>
+                <p class="menu-item">Trio de desserts gourmands</p>
+                <p class="menu-description">Fondant au chocolat, panna cotta et fruits frais</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Boissons</h3>
+                <p class="menu-item">Vin rouge • Vin blanc • Eau minérale</p>
+                <p class="menu-item">Cocktails • Jus de fruits • Café</p>
+            </div>
+        </div>
+
+        <div class="decoration">◆◆◆</div>
+
+        <div class="footer">
+            <p>Nous vous remercions de votre présence</p>
+            <p>✨ Une soirée inoubliable vous attend ✨</p>
+        </div>
+    </div>
+</body>
+</html>
